@@ -1,1 +1,1 @@
-This is app wali js File
+This is app JSON
